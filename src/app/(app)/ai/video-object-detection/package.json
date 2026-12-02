@@ -12,7 +12,7 @@
     "vite": "^6.0.5"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.2.2"
+    "@huggingface/transformers": "^4.3.2"
   },
   "overrides": {
     "tar": "^7.5.19",
